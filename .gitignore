@@ -1,0 +1,6 @@
+.sf/
+.sfdx/
+.localdevserver/
+**/.vscode/
+*.log
+.DS_Store
